@@ -1,0 +1,1 @@
+sudo unsquashfs   -d test -f filesystem.squashfs
