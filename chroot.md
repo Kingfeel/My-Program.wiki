@@ -1,4 +1,4 @@
-
+```
 unsquashfs filesystem.squashfs
 cd squashfs-root/
 
@@ -21,3 +21,4 @@ umount run/
 umount dev/pts/
 umount dev/
 mksquashfs squashfs-root/ filesystem.squashfs 
+```
